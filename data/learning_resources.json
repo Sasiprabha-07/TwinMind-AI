@@ -1,0 +1,34 @@
+[
+  {
+    "id": "res_1",
+    "student_id": "u1",
+    "subject": "DBMS",
+    "title": "SQL Joins Complete Guide (Inner, Left, Right)",
+    "resource_type": "YouTube tutorials",
+    "resource_link": "https://www.youtube.com/results?search_query=sql+joins+tutorial"
+  },
+  {
+    "id": "res_2",
+    "student_id": "u1",
+    "subject": "DBMS",
+    "title": "Normal Forms Cheat Sheet (1NF, 2NF, 3NF)",
+    "resource_type": "Cheat sheets",
+    "resource_link": "https://en.wikipedia.org/wiki/Database_normalization"
+  },
+  {
+    "id": "res_3",
+    "student_id": "u1",
+    "subject": "DBMS",
+    "title": "GeeksforGeeks Database Normalization Practice Problems",
+    "resource_type": "Practice questions",
+    "resource_link": "https://www.geeksforgeeks.org/dbms-normalization-practice-questions/"
+  },
+  {
+    "id": "res_4",
+    "student_id": "u1",
+    "subject": "Java",
+    "title": "Core Java OOP Concepts Explained",
+    "resource_type": "Documentation",
+    "resource_link": "https://docs.oracle.com/javase/tutorial/java/concepts/"
+  }
+]

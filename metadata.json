@@ -1,0 +1,6 @@
+{
+  "name": "TwinMind AI",
+  "description": "An AI-powered Digital Twin agent that serves as a highly personalized academic assistant for students, maintaining profiles, conversation memories, and custom schedules using Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "profile_id": "prof1",
+    "user_id": "u1",
+    "department": "Computer Science",
+    "semester": 6,
+    "attendance": 72,
+    "cgpa": 8.5,
+    "weak_subject": "DBMS",
+    "strong_subject": "Java",
+    "learning_goal": "Placement Preparation",
+    "preferred_study_time": "Night"
+  },
+  {
+    "profile_id": "prof_du0s0ad",
+    "user_id": "u6qu60i8",
+    "department": "Computer Science",
+    "semester": 1,
+    "attendance": 100,
+    "cgpa": 8,
+    "weak_subject": "None",
+    "strong_subject": "None",
+    "learning_goal": "General Studies",
+    "preferred_study_time": "Evening"
+  },
+  {
+    "profile_id": "prof_za5e5ns",
+    "user_id": "1",
+    "department": "IT",
+    "semester": 1,
+    "attendance": 75,
+    "cgpa": 8,
+    "weak_subject": "DBMS",
+    "strong_subject": "Java",
+    "learning_goal": "full stack developer",
+    "preferred_study_time": "Evening"
+  }
+]

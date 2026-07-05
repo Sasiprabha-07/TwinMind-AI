@@ -1,0 +1,30 @@
+[
+  {
+    "progress_id": "prog1",
+    "user_id": "u1",
+    "subject": "DBMS",
+    "completion_percentage": 45,
+    "updated_at": "2026-07-05T18:24:17.693Z"
+  },
+  {
+    "progress_id": "prog2",
+    "user_id": "u1",
+    "subject": "Java OOP",
+    "completion_percentage": 80,
+    "updated_at": "2026-07-05T18:24:17.693Z"
+  },
+  {
+    "progress_id": "prog3",
+    "user_id": "u1",
+    "subject": "Web Technologies",
+    "completion_percentage": 65,
+    "updated_at": "2026-07-05T18:24:17.693Z"
+  },
+  {
+    "progress_id": "prog4",
+    "user_id": "u1",
+    "subject": "Software Engineering",
+    "completion_percentage": 50,
+    "updated_at": "2026-07-05T18:24:17.693Z"
+  }
+]

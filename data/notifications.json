@@ -1,0 +1,30 @@
+[
+  {
+    "id": "notif_1",
+    "student_id": "u1",
+    "notification": "⚠️ low attendance alert (72%) detected in DBMS. Attend classes to avoid debarment!",
+    "status": "Unread",
+    "created_at": "2026-07-05T17:28:24.692Z"
+  },
+  {
+    "id": "notif_2",
+    "student_id": "u1",
+    "notification": "📚 Study challenge: Practice SQL joins today in Daily Challenges to improve weak area DBMS.",
+    "status": "Unread",
+    "created_at": "2026-07-05T15:28:24.692Z"
+  },
+  {
+    "id": "notif_3",
+    "student_id": "u1",
+    "notification": "📊 Weekly Report core compiled: Digital Twin advice summary is ready for download.",
+    "status": "Read",
+    "created_at": "2026-07-04T18:28:24.692Z"
+  },
+  {
+    "id": "notif_khrat4x",
+    "student_id": "1",
+    "notification": "🎯 Advisor challenge: Take 15 minutes today to practice normalization in your weak subject DBMS!",
+    "status": "Unread",
+    "created_at": "2026-07-05T18:28:24.783Z"
+  }
+]

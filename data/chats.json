@@ -1,0 +1,16 @@
+[
+  {
+    "chat_id": "c1",
+    "user_id": "u1",
+    "question": "Explain SQL Joins.",
+    "response": "In SQL, a **JOIN** clause is used to combine rows from two or more tables based on a related column between them.\n\nHere are the 4 main types of joins:\n1. **INNER JOIN**: Returns records that have matching values in both tables.\n2. **LEFT (OUTER) JOIN**: Returns all records from the left table, and matched records from the right. If no match is found, results are NULL.\n3. **RIGHT (OUTER) JOIN**: Returns all records from the right table, and matched records from the left.\n4. **FULL (OUTER) JOIN**: Returns all records when there is a match in either the left or right table.\n\n*Example:* `SELECT Orders.OrderID, Customers.CustomerName FROM Orders INNER JOIN Customers ON Orders.CustomerID = Customers.CustomerID;`",
+    "created_at": "2026-07-05T16:24:17.693Z"
+  },
+  {
+    "chat_id": "c2",
+    "user_id": "u1",
+    "question": "Explain Database Normalization.",
+    "response": "Database normalization is the process of structuring a database to reduce data redundancy and improve data integrity.\n\nIt involves organizing columns and tables to ensure their dependencies are properly enforced:\n\n*   **1NF (First Normal Form)**: Eliminate duplicate columns, create separate tables for related data, and identify each row with a unique primary key.\n*   **2NF (Second Normal Form)**: Must be in 1NF, and all non-key columns must depend entirely on the primary key (no partial dependencies).\n*   **3NF (Third Normal Form)**: Must be in 2NF, and no non-key columns depend transitively on the primary key (no transitive dependencies).\n\nNormalization makes the database efficient, avoids insert/update/delete anomalies, and optimizes storage.",
+    "created_at": "2026-07-05T17:24:17.693Z"
+  }
+]

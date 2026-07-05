@@ -1,0 +1,26 @@
+[
+  {
+    "plan_id": "plan1",
+    "user_id": "u1",
+    "task": "DBMS Revision - Normal Forms & SQL Joins",
+    "priority": "High",
+    "deadline": "2026-07-06",
+    "status": "Pending"
+  },
+  {
+    "plan_id": "plan2",
+    "user_id": "u1",
+    "task": "AI Assignment - Search Algorithms",
+    "priority": "Medium",
+    "deadline": "2026-07-08",
+    "status": "Pending"
+  },
+  {
+    "plan_id": "plan3",
+    "user_id": "u1",
+    "task": "Java Coding Practice - Dynamic Programming",
+    "priority": "High",
+    "deadline": "2026-07-07",
+    "status": "Completed"
+  }
+]
